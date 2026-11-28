@@ -13,8 +13,11 @@ jobs:
     steps:
 
       # Runs a single commane using the runners shell
+      - run: echo "Job automatically triggered by event ${{ github.event_name }} "
+
+      # Runs a set of commands
       - run:  |
-          echo "Job runningon a ${{ runner.os }} server hosted by GitHub."
+          echo "Job running on a ${{ runner.os }} server hosted by GitHub."
           echo "On branch ${{ github.ref }} of repository ${{ github.repository }}."
 
       - name: Check out repository code so it can be run by GitHub
