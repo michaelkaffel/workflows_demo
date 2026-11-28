@@ -21,7 +21,7 @@ jobs:
           echo "On branch ${{ github.ref }} of repository ${{ github.repository }}."
 
       - name: Check out repository code so it can be run by GitHub
-        uses: actions/checout@v3
+        uses: actions/checkout@v3
 
       - run: echo "The ${{ github.repository }} repository has beem cloned to the runner."
 
